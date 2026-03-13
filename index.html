@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="glass-card">
+            <h1>Number Guessing</h1>
+            <p class="subtitle">Guess a number between 1 and 100</p>
+            
+            <div class="input-group">
+                <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100" autocomplete="off">
+                <button id="submitBtn">Submit Guess</button>
+            </div>
+            
+            <div class="message-area" id="messageArea">
+                <!-- Messages will appear here -->
+            </div>
+            
+            <div class="stats">
+                <p>Attempts: <span id="attemptsCount">0</span></p>
+            </div>
+            
+            <button id="restartBtn" class="secondary-btn">Restart Game</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
